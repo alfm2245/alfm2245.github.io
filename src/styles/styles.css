@@ -20,6 +20,8 @@
   --font-size-xl: 1.5rem;
 
   --font-ubuntu: "Ubuntu", sans-serif;
+    animation-name: fade-up; 
+    animation-duration: 2s; 
 }
 
 @media (max-width: 768px) {
@@ -31,6 +33,22 @@
     --font-size-xl: 1.3rem;
   }
 }
+
+/* animation keyframes*/
+@keyframes fade-up { 
+  0% {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  25%, 75% { 
+    opacity: 1;
+    transform: translateY(0);
+    scale: 100%; 
+  } 
+}
+
+/* end of animation keyframes*/
+
 
 * {
   box-sizing: border-box;
